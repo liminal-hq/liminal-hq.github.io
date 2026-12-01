@@ -24,8 +24,8 @@ Quill ran fine on stock ReactOS, but it looked like a test machine. Afterglow al
 
 The answer turned out to be most of it.
 
-![Two desktops side by side. On the left, stock ReactOS 0.4.16 with its space wallpaper, blue icons and grey taskbar. On the right, the Afterglow remaster with a dusk wallpaper, warm folder icons, a near-black taskbar, a gold Start button and the Start menu open with an Afterglow banner down its side](/blog/afterglow-remaster/stock-and-afterglow-desktop.webp)
-*Stock ReactOS 0.4.16 on the left, the Afterglow remaster on the right, both captured in an emulator. The stock shot is 800 by 600 and the Afterglow one is scaled down from 1024 by 768 to match.*
+![The Afterglow desktop at 1024 by 768: a dusk wallpaper with a low sun, Quill open on a letter that begins "Hi, this is Quill", the Start menu open with a navy "Afterglow" banner down its side and warm icons for Programs, Documents, Settings, Search, Help and Support, Run, Log Off and Shut Down, a near-black taskbar with a gold Start button and the tray at the right](/blog/afterglow-remaster/afterglow-desktop.webp)
+*The Quill remix of the Afterglow desktop, with Quill open on its demo letter and the Start menu open, captured in an emulator at 1024 by 768.*
 
 ## Two repositories, one rule each
 
