@@ -24,8 +24,8 @@ Quill ran fine on stock ReactOS, but it looked like a test machine. Afterglow al
 
 The answer turned out to be most of it.
 
-![The Afterglow desktop at 1024 by 768: a dusk wallpaper with a low sun, Quill open on a letter that begins "Hi, this is Quill", the Start menu open with a navy "Afterglow" banner down its side and warm icons for Programs, Documents, Settings, Search, Help and Support, Run, Log Off and Shut Down, a near-black taskbar with a gold Start button and the tray at the right](/blog/afterglow-remaster/afterglow-desktop.webp)
-*The Quill remix of the Afterglow desktop, with Quill open on its demo letter and the Start menu open, captured in an emulator at 1024 by 768.*
+![Two desktops side by side. On the left, stock ReactOS 0.4.16 with its Nebula wallpaper (an earth-like planet and glowing rings in space), blue icons, a grey taskbar and the version text in the corner. On the right, the Afterglow remaster with a dusk wallpaper, warm folder icons, a near-black taskbar, a gold Start button and the Start menu open with an Afterglow banner down its side](/blog/afterglow-remaster/stock-and-afterglow-desktop.webp)
+*Stock ReactOS 0.4.16 on the left and the Afterglow remaster on the right, both captured in an emulator and shown to illustrate what the remaster changes. ReactOS is free software, licensed mainly under the GNU GPL version 2 with some components under other licences; its default wallpaper, Nebula, is by \_twotime under [CC BY 1.0](https://creativecommons.org/licenses/by/1.0/). The ReactOS name is a trademark of the ReactOS project, which is not affiliated with and does not endorse this post or Afterglow.*
 
 ## Two repositories, one rule each
 
@@ -83,6 +83,9 @@ Here is what is not proven yet:
 ## The Quill remix, in a browser tab
 
 The Quill remix is Quill's own recipe on top of ReactOS Liminal's compact image, which leaves out the web browser engine and the games. It adds Quill's 32-bit build, the Windows 3.x build running under WineVDM, a demo letter, a wallpaper named Quill Afterglow, Print to PDF, and one more saver, Quill Ghostwriter: a document that writes itself.
+
+![The Afterglow desktop at 1024 by 768: the Quill Afterglow wallpaper at dusk, Quill open on a letter that begins "Hi, this is Quill", the Start menu open with a navy "Afterglow" banner down its side and warm icons for Programs, Documents, Settings, Search, Help and Support, Run, Log Off and Shut Down, a near-black taskbar with a gold Start button and the tray at the right](/blog/afterglow-remaster/afterglow-desktop.webp)
+*The Quill remix as a visitor sees it: Quill open on its demo letter over the Quill Afterglow wallpaper, with the Start menu open. Captured from the demo page in an emulator at 1024 by 768.*
 
 It runs in [v86](https://github.com/copy/v86), an x86 emulator in JavaScript and WebAssembly. The disk is split into 512 compressed parts that the page fetches as the guest reads them: 53 MB in all, most of the parts empty. A 14.6 MB saved state brings the desktop back with Quill already open. In the latest headless check, that restore took 0.33 seconds.
 
